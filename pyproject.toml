@@ -1,0 +1,9 @@
+[project]
+name = "starweave"
+version = "0.1.0"
+description = "Collect five lights to weave a constellation in a drifting crystal field."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pygame==2.6.1",
+]
